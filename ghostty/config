@@ -8,3 +8,6 @@ font-size = 18
 
 # Use Dracula in both light and dark system appearances.
 theme = Dracula
+
+# Skip the confirmation prompt when closing a terminal or quitting Ghostty.
+confirm-close-surface = false
